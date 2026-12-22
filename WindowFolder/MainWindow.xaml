@@ -28,7 +28,7 @@
             <ComboBox x:Name="CBTo" Width="145"/>
         </StackPanel>
 
-        <StackPanel Grid.Row="2" Orientation="Horizontal" Margin="0,0,0,20">
+        <StackPanel Grid.Row="2" Orientation="Horizontal" Margin="0,10,0,20">
             <Button x:Name="BtnConvert" Content="Конвертировать" 
                     Width="150" Height="35" Click="BtnConvert_Click"/>
             
@@ -36,5 +36,12 @@
                     Width="150" Height="35" Margin="10,0,0,0"
                     Visibility="Collapsed" Click="BtnUpdate_Click"/>
         </StackPanel>
+        <TextBlock Grid.Row="3" x:Name="TbResult" Text="Результат: " 
+                   FontSize="16" FontWeight="Bold" 
+                   Margin="0,0,0,10"/>
+
+        <ListBox Grid.Row="4" x:Name="LbHistory" 
+                 Height="150"/>
+        
     </Grid>
 </Window>

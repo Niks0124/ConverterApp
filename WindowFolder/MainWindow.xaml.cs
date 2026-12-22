@@ -19,9 +19,29 @@ namespace ConverterApp.WindowFolder
     /// </summary>
     public partial class MainWindow : Window
     {
-        public MainWindow()
+        private string Roles;
+        private Dictionary<string, double> rates = new Dictionary<string, double>
+        {
+            { "RUB", 1.0 },
+            { "USD", 92.5 },
+            { "EUR", 100.2 }
+        };
+
+        public MainWindow(string role)
         {
             InitializeComponent();
+            Roles = role;
+
+            if (Roles == "admin")
+                BtnUpdate.Visibility = Visibility.Visible;
+
+            foreach (var key in rates.Keys)
+            {
+                CBFrom.Items.Add(key);
+                CBTo.Items.Add(key);
+            }
+            CBFrom.SelectedIndex = 1; 
+            CBTo.SelectedIndex = 0;
         }
 
         private void BtnConvert_Click(object sender, RoutedEventArgs e)
