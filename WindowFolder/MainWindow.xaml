@@ -1,0 +1,40 @@
+﻿<Window x:Class="ConverterApp.WindowFolder.MainWindow"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:d="http://schemas.microsoft.com/expression/blend/2008"
+        xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
+        xmlns:local="clr-namespace:ConverterApp.WindowFolder"
+        mc:Ignorable="d"
+        WindowStartupLocation="CenterScreen"
+        Title="Конвертер валют" Height="450" Width="600">
+    <Grid Margin="20">
+        <Grid.RowDefinitions>
+            <RowDefinition Height="Auto"/>
+            <RowDefinition Height="Auto"/>
+            <RowDefinition Height="Auto"/>
+            <RowDefinition Height="Auto"/>
+            <RowDefinition Height="*"/>
+        </Grid.RowDefinitions>
+
+        <TextBlock Grid.Row="0" Text="Конвертор валют" HorizontalAlignment="Center"
+                   x:Name="TbHeader" FontSize="27" Margin="0, 0, 0, 15"/>
+
+        <StackPanel Grid.Row="1" Orientation="Horizontal">
+            <TextBlock Text="Сумма: " VerticalAlignment="Center" FontSize="16"/>
+            <TextBox x:Name="TBAmount" Width="170"/>
+
+            <ComboBox x:Name="CBFrom" Width="150" Margin="10, 0, 0, 0"/>
+            <TextBlock Text=" -> " FontSize="17" VerticalAlignment="Center"/>
+            <ComboBox x:Name="CBTo" Width="145"/>
+        </StackPanel>
+
+        <StackPanel Grid.Row="2" Orientation="Horizontal" Margin="0,0,0,20">
+            <Button x:Name="BtnConvert" Content="Конвертировать" 
+                    Width="150" Height="35" Click="BtnConvert_Click"/>
+            
+            <Button x:Name="BtnUpdate" Content="Обновить курс"
+                    Width="150" Height="35" Margin="10,0,0,0"
+                    Visibility="Collapsed" Click="BtnUpdate_Click"/>
+        </StackPanel>
+    </Grid>
+</Window>
