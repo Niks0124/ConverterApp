@@ -6,7 +6,7 @@
         xmlns:local="clr-namespace:ConverterApp.WindowFolder"
         mc:Ignorable="d"
         WindowStartupLocation="CenterScreen"
-        Title="Конвертер валют" Height="450" Width="600">
+        Title="Конвертер валют" Height="450" Width="650">
     <Grid Margin="20">
         <Grid.RowDefinitions>
             <RowDefinition Height="Auto"/>

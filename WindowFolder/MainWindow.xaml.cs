@@ -26,8 +26,8 @@ namespace ConverterApp.WindowFolder
         private Dictionary<string, double> rates = new Dictionary<string, double>
         {
             { "RUB", 1.0 },
-            { "USD", 92.5 },
-            { "EUR", 100.2 }
+            { "USD", 82.6705 },
+            { "EUR", 89.07 }
         };
 
         public MainWindow(string role)
